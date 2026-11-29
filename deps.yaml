@@ -445,8 +445,8 @@ dependencies:
           destination: aws-auth
         - source: skills/core-skills/aws-billing-and-cost-management
           destination: aws-billing-and-cost-management
-        - source: skills/core-skills/aws-blocks
-          destination: aws-blocks
+        - source: skills/core-skills/aws-cdk-blocks
+          destination: aws-cdk-blocks
         - source: skills/core-skills/aws-cdk
           destination: aws-cdk
         - source: skills/core-skills/aws-cloudformation
@@ -577,8 +577,6 @@ dependencies:
           destination: enabling-lambda-vpc-internet-access
         - source: skills/specialized-skills/networking-and-content-delivery-skills/route53
           destination: route53
-        - source: skills/specialized-skills/networking-and-content-delivery-skills/routing-traffic-with-route53-and-cloudfront
-          destination: routing-traffic-with-route53-and-cloudfront
         - source: skills/specialized-skills/networking-and-content-delivery-skills/shieldadvanced
           destination: shieldadvanced
         - source: skills/specialized-skills/networking-and-content-delivery-skills/sitetositevpn
