@@ -738,12 +738,20 @@ dependencies:
       include:
         - source: skills/adp
           destination: adp
+        - source: skills/adp-governance
+          destination: adp-governance
+        - source: skills/adp-observability
+          destination: adp-observability
         - source: skills/cloud-byoc
           destination: cloud-byoc
+        - source: skills/cloud-byoc-sizing
+          destination: cloud-byoc-sizing
         - source: skills/cloud-dedicated
           destination: cloud-dedicated
         - source: skills/cloud-serverless
           destination: cloud-serverless
+        - source: skills/redpanda-docs
+          destination: redpanda-docs
         - source: skills/rpk
           destination: rpk
         - source: skills/rpk-cloud
