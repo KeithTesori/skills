@@ -731,8 +731,8 @@ dependencies:
     router:
       name: redpanda-skills
       description: >-
-        Use for Redpanda: rpk, Streaming and Admin API, Connect pipelines and
-        CDC, SQL, Agentic Data Plane, Cloud BYOC, Dedicated and Serverless.
+        Use for Redpanda: rpk, Streaming and Admin API, SQL, Agentic Data
+        Plane, Cloud BYOC, Dedicated and Serverless.
     selection:
       mode: explicit
       include:
@@ -744,28 +744,6 @@ dependencies:
           destination: cloud-dedicated
         - source: skills/cloud-serverless
           destination: cloud-serverless
-        - source: skills/connect
-          destination: connect
-        - source: skills/connect-cdc-dynamodb
-          destination: connect-cdc-dynamodb
-        - source: skills/connect-cdc-mongodb
-          destination: connect-cdc-mongodb
-        - source: skills/connect-cdc-mysql
-          destination: connect-cdc-mysql
-        - source: skills/connect-cdc-oracle
-          destination: connect-cdc-oracle
-        - source: skills/connect-cdc-postgres
-          destination: connect-cdc-postgres
-        - source: skills/connect-cdc-salesforce
-          destination: connect-cdc-salesforce
-        - source: skills/connect-cdc-spanner
-          destination: connect-cdc-spanner
-        - source: skills/connect-cdc-sqlserver
-          destination: connect-cdc-sqlserver
-        - source: skills/connect-cdc-tigerbeetle
-          destination: connect-cdc-tigerbeetle
-        - source: skills/connect-debugging
-          destination: connect-debugging
         - source: skills/rpk
           destination: rpk
         - source: skills/rpk-cloud
